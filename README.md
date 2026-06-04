@@ -28,11 +28,13 @@ The system integrates multiple sensors and actuators using a Raspberry Pi and pr
 
 ## System Architecture
 
-[Insert Wiring Diagram]
+<img width="498" height="712" alt="Wirring_diagram" src="https://github.com/user-attachments/assets/25421ffd-b5e2-4b1d-8545-3a96ea4a699f" />
+
 
 ## Grafana Dashboard
 
-[Insert Grafana Screenshot]
+<img width="1920" height="1080" alt="grafana" src="https://github.com/user-attachments/assets/2162d20a-1026-4fb4-8b93-ece1c72a252a" />
+
 
 The dashboard provides real-time visualization of:
 
@@ -45,13 +47,13 @@ The dashboard provides real-time visualization of:
 
 ## MQTT Communication
 
-[Insert MQTT Screenshot]
+<img width="1819" height="1079" alt="MQTT_+_publisher" src="https://github.com/user-attachments/assets/3bcc3633-66f3-46ae-a7f1-8f0007944db6" />
 
 The system uses MQTT publishers and subscribers to exchange sensor data and actuator commands.
 
 ## Hardware Setup
 
-[Insert Breadboard Photo]
+<img width="1600" height="1593" alt="Wirring" src="https://github.com/user-attachments/assets/f319a891-9328-444b-8dce-6778bdfd8b29" />
 
 The hardware integrates multiple sensors and actuators connected to a Raspberry Pi using both 3.3V and 5V power rails.
 
